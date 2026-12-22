@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CSS Properties</title>
+
+    <style>
+
+        /* Element Selector */
+        h1 {
+            color: blue;
+            text-align: center;
+        }
+
+        /* ID Selector */
+        #para {
+            color: red;
+            font-size: 20px;
+        }
+
+        /* Class Selector */
+        .demo {
+            font-family: Arial;
+            font-style: italic;
+            color: green;
+        }
+
+        /* Universal Selector */
+        * {
+            margin: 5px;
+        }
+
+        body {
+            background-color: lightyellow;
+        }
+
+    </style>
+
+</head>
+<body>
+
+    <h1>CSS Selectors and Properties</h1>
+
+    <p id="para">This is an ID selector.</p>
+
+    <p class="demo">This is a Class selector.</p>
+
+</body>
+</html>
