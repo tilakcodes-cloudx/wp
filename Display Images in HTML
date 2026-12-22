@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>HTML Images</title>
+</head>
+<body>
+
+    <h1>Displaying Images</h1>
+
+    <img src="college.jpg"
+         alt="College Building"
+         width="400"
+         height="250">
+
+    <br><br>
+
+    <img src="student.jpg"
+         alt="Student Image"
+         width="300"
+         height="200">
+
+</body>
+</html>
