@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Text Formatting</title>
+</head>
+<body>
+
+    <h1>HTML Text Formatting</h1>
+
+    <p><b>This is Bold Text</b></p>
+
+    <p><i>This is Italic Text</i></p>
+
+    <p><u>This is Underlined Text</u></p>
+
+    <p>Water Formula: H<sub>2</sub>O</p>
+
+    <p>Mathematical Expression: X<sup>2</sup></p>
+
+</body>
+</html>
