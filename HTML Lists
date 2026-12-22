@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>HTML Lists</title>
+</head>
+<body>
+
+    <h1>Course Details</h1>
+
+    <h2>Ordered List</h2>
+
+    <ol>
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>JavaScript</li>
+        <li>Python</li>
+    </ol>
+
+    <h2>Unordered List</h2>
+
+    <ul>
+        <li>BCA</li>
+        <li>BBA</li>
+        <li>B.Com</li>
+        <li>BA</li>
+    </ul>
+
+    <h2>Definition List</h2>
+
+    <dl>
+        <dt>HTML</dt>
+        <dd>HyperText Markup Language</dd>
+
+        <dt>CSS</dt>
+        <dd>Cascading Style Sheets</dd>
+
+        <dt>JavaScript</dt>
+        <dd>A scripting language used for webpages</dd>
+    </dl>
+
+</body>
+</html>
